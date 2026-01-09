@@ -1,0 +1,22 @@
+^.*\.Rproj$
+^\.Rproj\.user$
+^docs$
+# Start of projr section: do not edit by hand (update with projr_ignore_auto())
+^_raw_data/
+^_raw_data$
+^_tmp/
+^_tmp$
+^_output/
+^_output$
+^docs/
+^docs$
+^_bookdown\.yml$
+^_projr\.yml$
+^index\.Rmd$
+^_dependencies\.R$
+^_output\.yml$
+^renv_repos\.R$
+^_archive/
+^_archive$
+# End of projr section
+
